@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunch Picker Program</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍽️ Lunch Picker</h1>
+        <p>Manage your lunch menu and discover what to eat today!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="menu-card">
+            <h2>Add Lunch Items</h2>
+
+            <input
+                type="text"
+                id="lunch-input"
+                placeholder="Enter a lunch item..."
+            >
+
+            <div class="button-group">
+                <button onclick="addToEnd()">Add to End</button>
+                <button onclick="addToStart()">Add to Start</button>
+            </div>
+        </section>
+
+        <section class="menu-card">
+            <h2>Manage Your Menu</h2>
+
+            <div class="button-group">
+                <button class="remove-btn" onclick="removeLast()">Remove Last</button>
+                <button class="remove-btn" onclick="removeFirst()">Remove First</button>
+            </div>
+
+            <button class="random-btn" onclick="pickRandomLunch()">
+                🎲 Pick Random Lunch
+            </button>
+        </section>
+
+        <section class="menu-card">
+            <h2>Your Lunch Menu</h2>
+
+            <ul id="lunch-list">
+                <li>Your lunch menu is empty.</li>
+            </ul>
+
+            <button class="show-btn" onclick="displayMenu()">
+                Show Lunch Menu
+            </button>
+        </section>
+
+        <div id="message" class="message">
+            Welcome! Start adding your favourite lunches.
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Lunch Picker Program | Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
